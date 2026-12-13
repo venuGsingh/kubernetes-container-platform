@@ -1,0 +1,4 @@
+cluster_name       = "aks-enterprise-prod"
+location           = "centralindia"
+kubernetes_version = "1.29"
+subnet_id          = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-net/providers/Microsoft.Network/virtualNetworks/vnet-spoke/subnets/snet-aks"
